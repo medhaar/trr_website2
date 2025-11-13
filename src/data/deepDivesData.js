@@ -25,6 +25,17 @@ const POSTS = [
       imageAlt: "Piggy bank and rainy day umbrella representing emergency funds",
     },
     // add a new object here daily
+    // {
+    //   slug: "emergency-fund-how-much-in-indian-villages",
+    //   title: "How much emergency fund is enough in Indian villages?",
+    //   deck: "Tiered math using rent, dependents, and job volatility.",
+    //   date: "2025-11-07",
+    //   summary: "Tiered emergency-fund math using rent, dependents, and job volatility. A clear, India-first framework.",
+    //   tags: ["Risk", "Planning"],
+    //   readTime: 7,
+    //   image: "/images/deep-dives/emergency-fund.jpg",
+    //   imageAlt: "Piggy bank and rainy day umbrella representing emergency funds",
+    // },
   ];
   
   export default POSTS;

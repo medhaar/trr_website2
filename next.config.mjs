@@ -1,16 +1,15 @@
-// next.config.mjs
-import createMDX from "@next/mdx";
+// Import the module using the default export syntax
+import createMDXPlugin from '@next/mdx';
+import remarkGfm from 'remark-gfm';
 
-/** Enable MDX (.mdx) pages/components */
-const withMDX = createMDX({
-  extension: /\.mdx?$/,
-  // options: { /* mdxOptions if you need remark/rehype plugins later */ }
+const withMDX = createMDXPlugin({
+  options: {
+    remarkPlugins: [remarkGfm],
+    rehypePlugins: [],
+  },
 });
 
 /** @type {import('next').NextConfig} */
-const nextConfig = {
-  // Allow .mdx files to be routed alongside .js/.jsx
-  pageExtensions: ["js", "jsx", "mdx"],
-};
-
-export default withMDX(nextConfig);
+export default withMDX({
+  pageExtensions: ['js', 'jsx', 'ts', 'tsx', 'md', 'mdx'],
+});
