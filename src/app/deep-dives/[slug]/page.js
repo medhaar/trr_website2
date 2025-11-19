@@ -82,7 +82,7 @@ export default async function DeepDivePage({ params }) {
     return (
       <main className="min-h-screen bg-pink-50 text-gray-900">
         {/* Hero */}
-        <section className="px-4 bg-white border-b">
+        <section className="px-4 bg-white">
           <div className="mx-auto max-w-3xl py-12 text-center">
             <p className="text-sm font-semibold uppercase tracking-wider text-pink-700">
               Deep Dive
@@ -120,7 +120,7 @@ export default async function DeepDivePage({ params }) {
         {image ? (
           <section className="px-4 bg-white">
             <div className="mx-auto max-w-5xl">
-              <div className="aspect-[16/9] w-full overflow-hidden rounded-2xl border">
+              <div className="aspect-[16/9] w-full overflow-hidden rounded-2xl">
                 <img
                   src={image}
                   alt={imageAlt || title || slug}
