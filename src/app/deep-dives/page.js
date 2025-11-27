@@ -102,7 +102,7 @@ export default function DeepDivesPage() {
   return (
     <main className="min-h-screen bg-pink-50 text-gray-900">
       {/* Hero */}
-      <section className="px-4 border-b bg-white">
+      <section className="px-4 bg-white">
         <div className="mx-auto max-w-6xl py-10">
           <h1 className="text-4xl md:text-5xl font-extrabold leading-tight text-center">
             Dive Deeper
@@ -152,7 +152,7 @@ export default function DeepDivesPage() {
       </section>
 
       {/* Tag filters */}
-      <section className="px-4 bg-white border-b">
+      <section className="px-4 bg-white">
         <div className="mx-auto max-w-6xl pb-4 flex flex-wrap gap-2">
           {ALL_TAGS.map((t) => {
             const active = activeTags.includes(t);
@@ -184,7 +184,7 @@ export default function DeepDivesPage() {
             <a
               key={p.slug}
               href={`/deep-dives/${p.slug}`}
-              className="rounded-2xl border bg-white overflow-hidden flex flex-col hover:shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
+              className="rounded-2xl border-pink bg-white overflow-hidden flex flex-col hover:shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
               aria-label={`Read deep dive: ${p.title}`}
             >
               {/* Only render the image block when an image exists.

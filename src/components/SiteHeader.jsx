@@ -18,7 +18,7 @@ export default function SiteHeader() {
         <nav className="hidden md:flex items-center gap-8 text-xl font-medium text-black" aria-label="Primary">
           <a href="/" className="hover:text-pink-700">Home</a>
           <a href="/deep-dives" className="hover:text-pink-700">Articles</a>
-          <a href="#about" className="hover:text-pink-700">About</a>
+          <a href="/about" className="hover:text-pink-700">About</a>
         </nav>
 
         {/* Mobile Menu Icon */}
@@ -47,7 +47,7 @@ export default function SiteHeader() {
               <a href="/deep-dives" className="hover:text-pink-700" onClick={() => setIsMenuOpen(false)}>Articles</a>
             </li>
             <li>
-              <a href="#about" className="hover:text-pink-700" onClick={() => setIsMenuOpen(false)}>About</a>
+              <a href="/about" className="hover:text-pink-700" onClick={() => setIsMenuOpen(false)}>About</a>
             </li>
           </ul>
         </nav>
